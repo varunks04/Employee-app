@@ -1,3 +1,4 @@
 Employee Name: John Doe
 Department: HR
 Location: Bengaluru
+Salary : 1 Lakh
